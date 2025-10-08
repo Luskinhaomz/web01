@@ -31,7 +31,7 @@ public String listarProdutos(Model model) {
 
     @GetMapping("/novo")
     public String novoProdutoForm(Model model) {
-        model.addAttribute("produto", new Produto());
+        model.addAttribute("produto", new Produto(null, "", 0.0, 0));
         return "produto_form";
     }
 

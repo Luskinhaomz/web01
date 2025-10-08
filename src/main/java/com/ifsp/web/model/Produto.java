@@ -8,12 +8,16 @@ import jakarta.persistence.Id;
 @Entity
 public class Produto {
 
+    // DEFAULT constructor required by JPA
+    public Produto() {}
+
+    // convenience constructor (existing)
     public Produto(Long id, String nome, double preco, int estoque) {
-    this.id = id;
-    this.nome = nome;
-    this.preco = preco;
-    this.estoque = estoque;
-}
+        this.id = id;
+        this.nome = nome;
+        this.preco = preco;
+        this.estoque = estoque;
+    }
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
